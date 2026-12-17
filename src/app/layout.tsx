@@ -1,3 +1,4 @@
+import LandingMetrics from "next/script";
 import type { Metadata } from 'next';
 import '@/styles/globals.css';
 
@@ -30,6 +31,7 @@ export default function RootLayout({
         <html lang="es">
             <body>
                 {children}
+              <LandingMetrics src="/ma-landing.js" strategy="afterInteractive" />
             </body>
         </html>
     );
